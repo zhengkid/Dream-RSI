@@ -72,6 +72,7 @@ Yunsong Guo<sup>1</sup>
 </p>
 
 ## News
+- **Dec. 2026** — Our Dream-RSI is accepted at ICLR2027🎉. 
 - **October 2026** — Code released:
   [google-research/dream-rsi](https://github.com/google-research/dream-rsi). 
 - **Sep 2026** — Preprint and project page released:
